@@ -521,6 +521,12 @@
           "company": "Cheniere Energy",
           "story_url": "https://lngprime.com/americas/cheniere-seeks-ok-to-begin-site-preparation-activities-for-sabine-pass-lng-expansion/200494",
           "action": "Sought FERC approval to begin site preparation for the Sabine Pass Stage 5 LNG expansion"
+        },
+        {
+          "date": "2026-11-30",
+          "company": "Cheniere Energy",
+          "story_url": "https://lngprime.com/lng-terminals/cheniere-takes-fid-on-first-sabine-pass-lng-expansion-phase/200778",
+          "action": "Took FID on the first phase of the Sabine Pass LNG expansion in Louisiana"
         }
       ]
     },
@@ -1039,6 +1045,24 @@
           "company": "Allseas",
           "story_url": "https://lngprime.com/europe/deme-scores-ksi-lisims-lng-pipeline-gig/200602",
           "action": "Subcontracted DEME on the Prince Rupert Gas Transmission pipeline serving Ksi Lisims LNG"
+        },
+        {
+          "date": "2026-11-30",
+          "company": "Baker Hughes",
+          "story_url": "https://lngprime.com/americas/baker-hughes-clinches-lng-canada-gig/200767",
+          "action": "Secured contract to supply modular liquefaction trains for LNG Canada Phase 2"
+        },
+        {
+          "date": "2026-11-30",
+          "company": "Shell",
+          "story_url": "https://lngprime.com/americas/baker-hughes-clinches-lng-canada-gig/200767",
+          "action": "Shell-led LNG Canada Phase 2 drew a liquefaction train supply contract"
+        },
+        {
+          "date": "2026-11-30",
+          "company": "TC Energy",
+          "story_url": "https://lngprime.com/americas/second-first-nations-group-invests-in-lng-canada-pipeline/200759",
+          "action": "Closed investment agreement with CGL First Nations on the LNG Canada pipeline"
         }
       ]
     },
@@ -1357,6 +1381,18 @@
           "company": "YPF",
           "story_url": "https://lngprime.com/lng-terminals/argentina-approves-rigi-investment-scheme-for-ypfs-lng-project/200448",
           "action": "YPF-led Argentina LNG project approved for the RIGI investment incentive regime"
+        },
+        {
+          "date": "2026-11-30",
+          "company": "Eni",
+          "story_url": "https://lngprime.com/americas/ypf-eni-and-xrg-take-fid-on-argentina-lng-project/200802",
+          "action": "Took FID with YPF and XRG on the 12 mtpa Argentina LNG project"
+        },
+        {
+          "date": "2026-11-30",
+          "company": "XRG",
+          "story_url": "https://lngprime.com/americas/ypf-eni-and-xrg-take-fid-on-argentina-lng-project/200802",
+          "action": "Took FID with YPF and Eni on the Argentina LNG project"
         }
       ]
     },
