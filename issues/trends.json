@@ -248,6 +248,24 @@
           "company": "Petronas",
           "story_url": "https://www.rigzone.com/news/petronas_makes_first_delivery_of_biolng_from_malaysia_to_japan-29-nov-2026-185186-article?rss=true",
           "action": "Delivered its first bio-LNG cargo from Malaysia to Japan under an agreement with Tokyo Gas."
+        },
+        {
+          "date": "2026-12-01",
+          "company": "QatarEnergy",
+          "story_url": "https://lngprime.com/asia/qatarenergy-pens-10-year-lng-supply-deal-with-indias-gujarat-energy/200900",
+          "action": "Signed a 10-year LNG supply agreement with India's Gujarat Energy"
+        },
+        {
+          "date": "2026-12-02",
+          "company": "Centrica",
+          "story_url": "https://lngprime.com/contracts-and-tenders/centrica-unipec-ink-lng-mou/200918",
+          "action": "Unit signed MoU with China's Unipec to expand LNG trading cooperation in 2027 and beyond"
+        },
+        {
+          "date": "2026-12-02",
+          "company": "Unipec",
+          "story_url": "https://lngprime.com/contracts-and-tenders/centrica-unipec-ink-lng-mou/200918",
+          "action": "Unit signed MoU with Centrica unit to expand LNG trading cooperation"
         }
       ]
     },
@@ -527,6 +545,18 @@
           "company": "Cheniere Energy",
           "story_url": "https://lngprime.com/lng-terminals/cheniere-takes-fid-on-first-sabine-pass-lng-expansion-phase/200778",
           "action": "Took FID on the first phase of the Sabine Pass LNG expansion in Louisiana"
+        },
+        {
+          "date": "2026-12-01",
+          "company": "Cheniere Energy",
+          "story_url": "https://www.energy.gov/articles/energy-department-approves-additional-lng-exports-corpus-christi-lng",
+          "action": "Received DOE approval for a 15.45% increase in exports at Corpus Christi Liquefaction"
+        },
+        {
+          "date": "2026-12-01",
+          "company": "NextDecade",
+          "story_url": "https://lngprime.com/americas/nextdecade-seeks-ok-to-start-pre-filing-process-for-two-rio-grande-liquefaction-trains/200890",
+          "action": "Sought FERC pre-filing approval for two more Rio Grande liquefaction trains"
         }
       ]
     },
@@ -1200,6 +1230,12 @@
           "company": "Elenger",
           "story_url": "https://lngprime.com/americas/elenger-receives-another-us-lng-shipment-via-finnish-fsru/200693",
           "action": "Received another US LNG shipment through the FSRU-based import facility in Inkoo, Finland."
+        },
+        {
+          "date": "2026-12-02",
+          "company": "Hoegh Evi",
+          "story_url": "https://lngprime.com/asia/seatrium-wraps-up-hoegh-evi-fsru-conversion-job/200914",
+          "action": "Had LNG carrier Hoegh Gandria converted into an FSRU by Seatrium"
         }
       ]
     },
