@@ -272,6 +272,24 @@
           "company": "PLN Energi Primer Indonesia",
           "story_url": "https://lngprime.com/asia/indonesias-pln-epi-inks-abadi-lng-deal/201004",
           "action": "Secured about 600 LNG cargoes from Inpex-led Abadi LNG under a long-term agreement"
+        },
+        {
+          "date": "2026-12-04",
+          "company": "Petronas",
+          "story_url": "https://lngprime.com/asia/petronas-sembcorp-ink-lng-pact/201075",
+          "action": "Agreed with Singapore's Sembcorp to collaborate on LNG for Singapore gas supply security"
+        },
+        {
+          "date": "2026-12-04",
+          "company": "Sembcorp Industries",
+          "story_url": "https://lngprime.com/asia/petronas-sembcorp-ink-lng-pact/201075",
+          "action": "Agreed to collaborate with Petronas on LNG to strengthen Singapore's gas supply"
+        },
+        {
+          "date": "2026-12-03",
+          "company": "Inpex",
+          "story_url": "https://lngprime.com/asia/indonesias-pln-epi-inks-abadi-lng-deal/201004",
+          "action": "Led Abadi LNG project that secured about 600 cargoes under a long-term deal with PLN EPI"
         }
       ]
     },
@@ -563,6 +581,12 @@
           "company": "NextDecade",
           "story_url": "https://lngprime.com/americas/nextdecade-seeks-ok-to-start-pre-filing-process-for-two-rio-grande-liquefaction-trains/200890",
           "action": "Sought FERC pre-filing approval for two more Rio Grande liquefaction trains"
+        },
+        {
+          "date": "2026-12-04",
+          "company": "Delfin Midstream",
+          "story_url": "https://lngprime.com/americas/delfin-lng-secures-new-ferc-extension/201038",
+          "action": "Secured another FERC extension for onshore part of its Louisiana floating LNG export project"
         }
       ]
     },
@@ -956,6 +980,18 @@
           "company": "Puro.earth",
           "story_url": "https://carbonherald.com/puro-earth-issues-record-280449-carbon-removal-certificates-for-adm-nebraska-project",
           "action": "Issued a record 280,449 carbon removal certificates for the ADM Nebraska carbon capture project."
+        },
+        {
+          "date": "2026-12-02",
+          "company": "Deloitte",
+          "story_url": "https://www.esgtoday.com/eu-facilitates-e120-million-carbon-removal-investments-from-buyers-including-deloitte-salesforce",
+          "action": "Joined EU Buyers' Club offtake agreements for carbon removal projects across Europe"
+        },
+        {
+          "date": "2026-12-02",
+          "company": "Salesforce",
+          "story_url": "https://www.esgtoday.com/eu-facilitates-e120-million-carbon-removal-investments-from-buyers-including-deloitte-salesforce",
+          "action": "Joined EU Buyers' Club offtake agreements for carbon removal projects across Europe"
         }
       ]
     },
