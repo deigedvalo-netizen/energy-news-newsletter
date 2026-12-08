@@ -296,6 +296,24 @@
           "company": "Petronas",
           "story_url": "https://lngprime.com/asia/malaysias-petronas-extends-japanese-lng-supply-deal/201145",
           "action": "Extended its long-term LNG sales agreement with Japan's Sendai for another ten years."
+        },
+        {
+          "date": "2026-12-08",
+          "company": "Marubeni",
+          "story_url": "https://lngprime.com/australia-and-oceania/marubeni-seals-papua-lng-deal/201173",
+          "action": "Agreed to buy Papua LNG volumes from the TotalEnergies-led joint venture."
+        },
+        {
+          "date": "2026-12-08",
+          "company": "TotalEnergies",
+          "story_url": "https://lngprime.com/australia-and-oceania/marubeni-seals-papua-lng-deal/201173",
+          "action": "Joint venture agreed to sell Papua LNG volumes to Japan's Marubeni."
+        },
+        {
+          "date": "2026-12-08",
+          "company": "QatarEnergy",
+          "story_url": "https://www.rigzone.com/news/qatarenergy_signs_10_year_lng_supply_deal_with_indias_gel-08-dec-2026-185263-article?rss=true",
+          "action": "Signed a 10-year LNG supply deal with India's GEL."
         }
       ]
     },
@@ -599,6 +617,12 @@
           "company": "Cheniere",
           "story_url": "https://lngprime.com/americas/chenieres-corpus-christi-trains-8-and-9-project-62-6-percent-complete/201160",
           "action": "Continued construction of Corpus Christi Midscale Trains 8 and 9, reported 62.6 percent complete."
+        },
+        {
+          "date": "2026-12-08",
+          "company": "Sempra",
+          "story_url": "https://lngprime.com/americas/construction-advances-on-sempra-infrastructures-port-arthur-lng-terminal/201232",
+          "action": "Continued Port Arthur LNG export terminal construction with Bechtel."
         }
       ]
     },
