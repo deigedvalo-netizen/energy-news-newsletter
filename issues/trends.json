@@ -623,6 +623,12 @@
           "company": "Sempra",
           "story_url": "https://lngprime.com/americas/construction-advances-on-sempra-infrastructures-port-arthur-lng-terminal/201232",
           "action": "Continued Port Arthur LNG export terminal construction with Bechtel."
+        },
+        {
+          "date": "2026-12-09",
+          "company": "Golden Pass LNG",
+          "story_url": "https://lngprime.com/americas/uks-south-hook-terminal-gets-first-golden-pass-lng-cargo/201310",
+          "action": "Shipped its first LNG cargo from the Texas facility to the UK's South Hook terminal."
         }
       ]
     },
@@ -1637,6 +1643,35 @@
           "company": "Aslan Energy Capital",
           "story_url": "https://lngprime.com/uncategorized/duo-to-study-batam-lng-project/200532",
           "action": "Signed MOU with PLN Batam to study LNG supply for Batam power"
+        }
+      ]
+    },
+    {
+      "trend_id": "bio-lng-supply-chain",
+      "name": "Bio-LNG supply and bunkering build-out",
+      "thesis": "Gas suppliers, utilities and shipping firms are starting bio-LNG production and building supply networks for vessels.",
+      "commodities": [
+        "NATURAL_GAS"
+      ],
+      "first_seen": "2026-12-09",
+      "mentions": [
+        {
+          "date": "2026-12-09",
+          "company": "St1 Biokraft",
+          "story_url": "https://lngprime.com/europe/st1-biokraft-finnish-plant-delivers-first-bio-lng-supplies/201348",
+          "action": "Delivered first bio-LNG supplies from its plant in Nurmo, Finland."
+        },
+        {
+          "date": "2026-12-10",
+          "company": "MOL",
+          "story_url": "https://lngprime.com/asia/japans-mol-osaka-gas-in-bio-lng-bunkering-move/201362",
+          "action": "Launching a joint study with Osaka Gas on a bio-LNG supply network for vessels in Japan."
+        },
+        {
+          "date": "2026-12-10",
+          "company": "Osaka Gas",
+          "story_url": "https://lngprime.com/asia/japans-mol-osaka-gas-in-bio-lng-bunkering-move/201362",
+          "action": "Joined MOL in a joint study on establishing a bio-LNG supply network for vessels."
         }
       ]
     }
