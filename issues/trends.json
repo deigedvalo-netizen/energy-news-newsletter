@@ -314,6 +314,18 @@
           "company": "QatarEnergy",
           "story_url": "https://www.rigzone.com/news/qatarenergy_signs_10_year_lng_supply_deal_with_indias_gel-08-dec-2026-185263-article?rss=true",
           "action": "Signed a 10-year LNG supply deal with India's GEL."
+        },
+        {
+          "date": "2026-12-11",
+          "company": "TotalEnergies",
+          "story_url": "https://www.rigzone.com/news/totalenergies_kumul_bag_15year_lng_deal_to_supply_marubeni-11-dec-2026-185299-article?rss=true",
+          "action": "Signed 15-year LNG supply deal with Kumul to supply Marubeni, moving Papua LNG toward investment decision."
+        },
+        {
+          "date": "2026-12-11",
+          "company": "Brunei LNG",
+          "story_url": "https://lngprime.com/asia/brunei-lng-seals-lng-supply-deal-with-japans-tokyo-gas/201382",
+          "action": "Signed multi-year LNG sales and purchase agreement with Japan's Tokyo Gas."
         }
       ]
     },
@@ -1368,6 +1380,12 @@
           "company": "Petronas Gas",
           "story_url": "https://lngprime.com/asia/misc-petronas-gas-ink-20-year-fsru-deal/201156",
           "action": "Signed a 20-year deal with MISC for a newbuild FSRU serving the Lumut import terminal."
+        },
+        {
+          "date": "2026-12-11",
+          "company": "Excelerate Energy",
+          "story_url": "https://lngprime.com/contracts-and-tenders/wood-bags-iraq-lng-terminal-gig/201391",
+          "action": "Hired Wood for project management on Iraq's first LNG import terminal at Khor Al Zubair."
         }
       ]
     },
