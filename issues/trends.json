@@ -332,6 +332,18 @@
           "company": "Tokyo Gas",
           "story_url": "https://lngprime.com/asia/brunei-lng-seals-lng-supply-deal-with-japans-tokyo-gas/201382",
           "action": "Agreed multi-year LNG purchase from Brunei LNG."
+        },
+        {
+          "date": "2026-12-11",
+          "company": "Brunei LNG",
+          "story_url": "https://lngprime.com/asia/brunei-lng-seals-lng-supply-deal-with-japans-tokyo-gas/201382",
+          "action": "Signed a multi-year LNG sales and purchase agreement with Tokyo Gas"
+        },
+        {
+          "date": "2026-12-11",
+          "company": "TotalEnergies",
+          "story_url": "https://www.rigzone.com/news/totalenergies_kumul_bag_15year_lng_deal_to_supply_marubeni-11-dec-2026-185299-article?rss=true",
+          "action": "Agreed with Kumul a 15-year LNG deal to supply Marubeni"
         }
       ]
     },
@@ -647,6 +659,12 @@
           "company": "Golden Pass LNG",
           "story_url": "https://lngprime.com/americas/uks-south-hook-terminal-gets-first-golden-pass-lng-cargo/201310",
           "action": "Shipped its first LNG cargo from the Texas facility to the UK's South Hook terminal."
+        },
+        {
+          "date": "2026-12-14",
+          "company": "Sempra",
+          "story_url": "https://lngprime.com/americas/cameron-lng-gets-pre-filing-waiver-for-capacity-boost/201466",
+          "action": "Secured FERC pre-filing waiver to raise Cameron LNG's authorized export capacity"
         }
       ]
     },
@@ -748,6 +766,18 @@
           "company": "Woodside Energy",
           "story_url": "https://www.rigzone.com/news/senegal_woodside_pursue_talks_on_potential_sangomar_expansion-09-dec-2026-185273-article?rss=true",
           "action": "Agreed with Senegal to keep discussing Sangomar phase 2 and commercialization of the field's natural gas."
+        },
+        {
+          "date": "2026-12-13",
+          "company": "ExxonMobil",
+          "story_url": "https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf?syn-25a6b1a6=1",
+          "action": "Reported set to approve LNG plants in Mozambique and Papua New Guinea in a $45bn push"
+        },
+        {
+          "date": "2026-12-14",
+          "company": "TotalEnergies",
+          "story_url": "https://lngprime.com/australia-and-oceania/papua-lng-fid-expected-this-week/201510",
+          "action": "With ExxonMobil, expected to take FID on the $14.5 billion Papua LNG project"
         }
       ]
     },
@@ -1392,6 +1422,12 @@
           "company": "Excelerate Energy",
           "story_url": "https://lngprime.com/contracts-and-tenders/wood-bags-iraq-lng-terminal-gig/201391",
           "action": "Hired Wood for project management on Iraq's first LNG import terminal at Khor Al Zubair."
+        },
+        {
+          "date": "2026-12-11",
+          "company": "Excelerate Energy",
+          "story_url": "https://lngprime.com/contracts-and-tenders/wood-bags-iraq-lng-terminal-gig/201391",
+          "action": "Hired Wood for project management on Iraq's first LNG import terminal"
         }
       ]
     },
