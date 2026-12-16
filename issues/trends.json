@@ -344,6 +344,30 @@
           "company": "TotalEnergies",
           "story_url": "https://www.rigzone.com/news/totalenergies_kumul_bag_15year_lng_deal_to_supply_marubeni-11-dec-2026-185299-article?rss=true",
           "action": "Agreed with Kumul a 15-year LNG deal to supply Marubeni"
+        },
+        {
+          "date": "2026-12-15",
+          "company": "Venture Global",
+          "story_url": "https://lngprime.com/americas/venture-global-petrochina-pen-20-year-lng-spa/201613",
+          "action": "Signed a 20-year LNG sales and purchase agreement with PetroChina International."
+        },
+        {
+          "date": "2026-12-15",
+          "company": "PetroChina",
+          "story_url": "https://lngprime.com/americas/venture-global-petrochina-pen-20-year-lng-spa/201613",
+          "action": "Signed a 20-year LNG purchase deal with Venture Global."
+        },
+        {
+          "date": "2026-12-15",
+          "company": "Eni",
+          "story_url": "https://lngprime.com/asia/jogmec-agrees-lng-supply-framework-with-eni/201594",
+          "action": "Agreed an LNG supply cooperation framework with Japan's JOGMEC for energy contingencies."
+        },
+        {
+          "date": "2026-12-15",
+          "company": "JOGMEC",
+          "story_url": "https://lngprime.com/asia/jogmec-agrees-lng-supply-framework-with-eni/201594",
+          "action": "Agreed a framework with Eni to ensure stable LNG supply in energy contingencies."
         }
       ]
     },
@@ -778,6 +802,12 @@
           "company": "TotalEnergies",
           "story_url": "https://lngprime.com/australia-and-oceania/papua-lng-fid-expected-this-week/201510",
           "action": "With ExxonMobil, expected to take FID on the $14.5 billion Papua LNG project"
+        },
+        {
+          "date": "2026-12-15",
+          "company": "Maurel & Prom",
+          "story_url": "https://lngprime.com/africa/maurel-prom-seals-gas-supply-deal-for-tanzanian-small-scale-lng-plant/201570",
+          "action": "Signed additional gas supply agreement for Auyan Green Energy's mini LNG project in Mtwara, Tanzania."
         }
       ]
     },
@@ -897,6 +927,18 @@
           "company": "Asosiasi Biochar Indonesia Internasional",
           "story_url": "https://carbonherald.com/abii-strengthens-partnerships-to-advance-biochar-in-indonesia",
           "action": "Strengthened partnerships to advance biochar in Indonesia"
+        },
+        {
+          "date": "2026-12-15",
+          "company": "Exomad Green",
+          "story_url": "https://carbonherald.com/isometric-to-certify-exomad-greens-new-cotoca-biochar-project",
+          "action": "Partnered with Isometric to certify its new Cotoca biochar project."
+        },
+        {
+          "date": "2026-12-15",
+          "company": "Isometric",
+          "story_url": "https://carbonherald.com/isometric-to-certify-exomad-greens-new-cotoca-biochar-project",
+          "action": "Will certify Exomad Green's new Cotoca biochar project."
         }
       ]
     },
@@ -1088,6 +1130,12 @@
           "company": "Salesforce",
           "story_url": "https://www.esgtoday.com/eu-facilitates-e120-million-carbon-removal-investments-from-buyers-including-deloitte-salesforce",
           "action": "Joined EU Buyers' Club offtake agreements for carbon removal projects across Europe"
+        },
+        {
+          "date": "2026-12-14",
+          "company": "Tide",
+          "story_url": "https://carbonherald.com/tide-partners-with-cur8-and-invests-in-an-india-based-carbon-removal-portfolio",
+          "action": "Began multi-year partnership with CUR8, investing in 16,000 tCO2 of India-based carbon removal."
         }
       ]
     },
