@@ -368,6 +368,12 @@
           "company": "JOGMEC",
           "story_url": "https://lngprime.com/asia/jogmec-agrees-lng-supply-framework-with-eni/201594",
           "action": "Agreed a framework with Eni to ensure stable LNG supply in energy contingencies."
+        },
+        {
+          "date": "2026-12-17",
+          "company": "ExxonMobil",
+          "story_url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+          "action": "Advancing Papua LNG, a $14.5 billion project geared toward Asian markets"
         }
       ]
     },
@@ -689,6 +695,18 @@
           "company": "Sempra",
           "story_url": "https://lngprime.com/americas/cameron-lng-gets-pre-filing-waiver-for-capacity-boost/201466",
           "action": "Secured FERC pre-filing waiver to raise Cameron LNG's authorized export capacity"
+        },
+        {
+          "date": "2026-12-17",
+          "company": "NextDecade",
+          "story_url": "https://lngprime.com/americas/nextdecades-rio-grande-lng-seeks-approval-for-cooldown-cargoes/201799",
+          "action": "Sought DOE approval for cooldown cargoes and re-exports as Rio Grande LNG commissioning proceeds"
+        },
+        {
+          "date": "2026-12-17",
+          "company": "Glenfarne",
+          "story_url": "https://lngprime.com/americas/centalion-triples-texas-lng-offtake/201754",
+          "action": "Texas LNG gained an additional 1 mtpa 20-year offtake from trader Centalion"
         }
       ]
     },
@@ -1136,6 +1154,30 @@
           "company": "Tide",
           "story_url": "https://carbonherald.com/tide-partners-with-cur8-and-invests-in-an-india-based-carbon-removal-portfolio",
           "action": "Began multi-year partnership with CUR8, investing in 16,000 tCO2 of India-based carbon removal."
+        },
+        {
+          "date": "2026-12-17",
+          "company": "Air New Zealand",
+          "story_url": "https://carbonherald.com/air-new-zealand-selects-deep-sky-for-first-direct-air-capture-credit-purchase",
+          "action": "Agreed to buy direct air capture removal credits from Deep Sky in its first DAC purchase"
+        },
+        {
+          "date": "2026-12-16",
+          "company": "BCG",
+          "story_url": "https://www.esgtoday.com/bcg-bain-sign-reforestation-based-carbon-removal-deals-with-mombak",
+          "action": "Signed reforestation-based carbon removal deals with Mombak"
+        },
+        {
+          "date": "2026-12-16",
+          "company": "Bain",
+          "story_url": "https://www.esgtoday.com/bcg-bain-sign-reforestation-based-carbon-removal-deals-with-mombak",
+          "action": "Signed reforestation-based carbon removal deals with Mombak"
+        },
+        {
+          "date": "2026-12-17",
+          "company": "MS Reinsurance",
+          "story_url": "https://carbonherald.com/ms-reinsurance-invests-in-a-carbon-removals-portfolio-via-climeworks-solutions",
+          "action": "Investing in a carbon dioxide removal portfolio assembled via Climeworks Solutions"
         }
       ]
     },
