@@ -374,6 +374,12 @@
           "company": "ExxonMobil",
           "story_url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
           "action": "Advancing Papua LNG, a $14.5 billion project geared toward Asian markets"
+        },
+        {
+          "date": "2026-12-18",
+          "company": "Equinor",
+          "story_url": "https://lngprime.com/asia/kumul-seals-png-lng-supply-deal-with-osaka-gas-and-equinor/201859",
+          "action": "Signed long-term LNG sale and purchase agreement for PNG LNG volumes alongside Osaka Gas."
         }
       ]
     },
@@ -707,6 +713,12 @@
           "company": "Glenfarne",
           "story_url": "https://lngprime.com/americas/centalion-triples-texas-lng-offtake/201754",
           "action": "Texas LNG gained an additional 1 mtpa 20-year offtake from trader Centalion"
+        },
+        {
+          "date": "2026-12-17",
+          "company": "Gunvor",
+          "story_url": "https://lngprime.com/americas/centalion-triples-texas-lng-offtake/201754",
+          "action": "Agreed to buy an additional 1 million tonnes per annum of Texas LNG over 20 years."
         }
       ]
     },
@@ -1178,6 +1190,18 @@
           "company": "MS Reinsurance",
           "story_url": "https://carbonherald.com/ms-reinsurance-invests-in-a-carbon-removals-portfolio-via-climeworks-solutions",
           "action": "Investing in a carbon dioxide removal portfolio assembled via Climeworks Solutions"
+        },
+        {
+          "date": "2026-12-18",
+          "company": "Google",
+          "story_url": "https://www.esgtoday.com/google-anthropic-join-84-million-deal-to-remove-and-store-carbon-using-mining-waste",
+          "action": "Joined Frontier $84 million offtake deal for carbon removal using mining waste."
+        },
+        {
+          "date": "2026-12-17",
+          "company": "Climeworks",
+          "story_url": "https://carbonherald.com/ms-reinsurance-invests-in-a-carbon-removals-portfolio-via-climeworks-solutions",
+          "action": "MS Reinsurance invested in a carbon removals portfolio assembled via Climeworks."
         }
       ]
     },
