@@ -1,0 +1,284 @@
+{
+ "run_id": "20261219T155659Z-0da068",
+ "started_at": "2026-12-19T15:56:59.910618+00:00",
+ "sources": [
+  {
+   "source_id": "bbc-business",
+   "tier": 1,
+   "status": "OK",
+   "reason": null,
+   "items_seen": 49,
+   "new": 5
+  },
+  {
+   "source_id": "carbon-brief",
+   "tier": 1,
+   "status": "OK",
+   "reason": null,
+   "items_seen": 12,
+   "new": 0
+  },
+  {
+   "source_id": "cnbc-energy",
+   "tier": 1,
+   "status": "OK",
+   "reason": null,
+   "items_seen": 30,
+   "new": 1
+  },
+  {
+   "source_id": "doe-newsroom",
+   "tier": 1,
+   "status": "OK",
+   "reason": null,
+   "items_seen": 15,
+   "new": 0
+  },
+  {
+   "source_id": "ec-climate-news",
+   "tier": 1,
+   "status": "OK",
+   "reason": null,
+   "items_seen": 12,
+   "new": 0
+  },
+  {
+   "source_id": "eia-gas-diesel",
+   "tier": 1,
+   "status": "NOT_MODIFIED",
+   "reason": null,
+   "items_seen": 0,
+   "new": 0
+  },
+  {
+   "source_id": "eia-heating-oil-propane",
+   "tier": 1,
+   "status": "NOT_MODIFIED",
+   "reason": null,
+   "items_seen": 0,
+   "new": 0
+  },
+  {
+   "source_id": "eia-press",
+   "tier": 1,
+   "status": "NOT_MODIFIED",
+   "reason": null,
+   "items_seen": 0,
+   "new": 0
+  },
+  {
+   "source_id": "eia-today-in-energy",
+   "tier": 1,
+   "status": "NOT_MODIFIED",
+   "reason": null,
+   "items_seen": 0,
+   "new": 0
+  },
+  {
+   "source_id": "ft-energy",
+   "tier": 1,
+   "status": "OK",
+   "reason": null,
+   "items_seen": 25,
+   "new": 1
+  },
+  {
+   "source_id": "guardian-api",
+   "tier": 1,
+   "status": "OK",
+   "reason": null,
+   "items_seen": 8,
+   "new": 0
+  },
+  {
+   "source_id": "guardian-energy",
+   "tier": 1,
+   "status": "OK",
+   "reason": null,
+   "items_seen": 20,
+   "new": 0
+  },
+  {
+   "source_id": "icap-news",
+   "tier": 1,
+   "status": "OK",
+   "reason": null,
+   "items_seen": 12,
+   "new": 1
+  },
+  {
+   "source_id": "unfccc-news",
+   "tier": 1,
+   "status": "FAILED",
+   "reason": "SELECTOR_NO_MATCH",
+   "items_seen": 0,
+   "new": 0
+  },
+  {
+   "source_id": "verra-news",
+   "tier": 1,
+   "status": "NOT_MODIFIED",
+   "reason": null,
+   "items_seen": 0,
+   "new": 0
+  },
+  {
+   "source_id": "canary-media",
+   "tier": 2,
+   "status": "OK",
+   "reason": null,
+   "items_seen": 100,
+   "new": 4
+  },
+  {
+   "source_id": "carbon-herald",
+   "tier": 2,
+   "status": "FAILED",
+   "reason": "unparseable feed: <unknown>:2:119: not well-formed (invalid token)",
+   "items_seen": 0,
+   "new": 0
+  },
+  {
+   "source_id": "carbon-pulse",
+   "tier": 2,
+   "status": "OK",
+   "reason": null,
+   "items_seen": 10,
+   "new": 8
+  },
+  {
+   "source_id": "esg-today",
+   "tier": 2,
+   "status": "NOT_MODIFIED",
+   "reason": null,
+   "items_seen": 0,
+   "new": 0
+  },
+  {
+   "source_id": "lng-prime",
+   "tier": 2,
+   "status": "NOT_MODIFIED",
+   "reason": null,
+   "items_seen": 0,
+   "new": 0
+  },
+  {
+   "source_id": "newsdata-carbon",
+   "tier": 2,
+   "status": "OK",
+   "reason": null,
+   "items_seen": 49,
+   "new": 42
+  },
+  {
+   "source_id": "offshore-energy",
+   "tier": 2,
+   "status": "FAILED",
+   "reason": "HTTP 429",
+   "items_seen": 0,
+   "new": 0
+  },
+  {
+   "source_id": "prnewswire-energy",
+   "tier": 2,
+   "status": "OK",
+   "reason": null,
+   "items_seen": 20,
+   "new": 12
+  },
+  {
+   "source_id": "rigzone",
+   "tier": 2,
+   "status": "OK",
+   "reason": null,
+   "items_seen": 20,
+   "new": 4
+  },
+  {
+   "source_id": "trellis",
+   "tier": 2,
+   "status": "OK",
+   "reason": null,
+   "items_seen": 10,
+   "new": 0
+  },
+  {
+   "source_id": "utility-dive",
+   "tier": 2,
+   "status": "OK",
+   "reason": null,
+   "items_seen": 10,
+   "new": 1
+  }
+ ],
+ "sources_skipped": [
+  {
+   "source_id": "ferc-news",
+   "tos_status": "ALLOWED",
+   "enabled": false
+  },
+  {
+   "source_id": "iea-news",
+   "tos_status": "HEADLINE_ONLY",
+   "enabled": false
+  },
+  {
+   "source_id": "opec-press",
+   "tos_status": "HEADLINE_ONLY",
+   "enabled": false
+  },
+  {
+   "source_id": "carb-cap-and-invest",
+   "tos_status": "HEADLINE_ONLY",
+   "enabled": false
+  },
+  {
+   "source_id": "gdelt-major-press",
+   "tos_status": "HEADLINE_ONLY",
+   "enabled": false
+  },
+  {
+   "source_id": "gdelt-carbon-trade",
+   "tos_status": "HEADLINE_ONLY",
+   "enabled": false
+  },
+  {
+   "source_id": "oilprice",
+   "tos_status": "HEADLINE_ONLY",
+   "enabled": false
+  },
+  {
+   "source_id": "reuters",
+   "tos_status": "BLOCKED",
+   "enabled": true
+  },
+  {
+   "source_id": "bloomberg",
+   "tos_status": "BLOCKED",
+   "enabled": true
+  },
+  {
+   "source_id": "ap-energy",
+   "tos_status": "BLOCKED",
+   "enabled": true
+  },
+  {
+   "source_id": "platts-argus",
+   "tos_status": "BLOCKED",
+   "enabled": true
+  },
+  {
+   "source_id": "cdr-fyi",
+   "tos_status": "REFERENCE_ONLY",
+   "enabled": true
+  }
+ ],
+ "new_articles": 79,
+ "clusters": 196,
+ "published": false,
+ "prices_enabled": false,
+ "finished_at": "2026-12-19T15:57:14.000901+00:00",
+ "digest_bytes": 59825,
+ "archived_week": null,
+ "feed_sha256": "80e474bedbf082b5418def41f096fcb7f30a01e3a718c2a2a1f5df97a9639e03"
+}
