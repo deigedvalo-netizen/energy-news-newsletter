@@ -464,6 +464,11 @@
       "date": "2026-12-19",
       "status": "SUBMITTED",
       "feed_sha256": "80e474bedbf082b5418def41f096fcb7f30a01e3a718c2a2a1f5df97a9639e03"
+    },
+    {
+      "date": "2026-12-20",
+      "status": "SUBMITTED",
+      "feed_sha256": "264782b3ab4672adbf156794d0201d9edfa5b121ffe98bed1fe0cc96a4c2bd7f"
     }
   ]
 }
