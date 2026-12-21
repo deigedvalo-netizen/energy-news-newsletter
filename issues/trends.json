@@ -725,6 +725,30 @@
           "company": "Gunvor",
           "story_url": "https://lngprime.com/americas/centalion-triples-texas-lng-offtake/201754",
           "action": "Agreed to buy an additional 1 million tonnes per annum of Texas LNG over 20 years."
+        },
+        {
+          "date": "2026-12-21",
+          "company": "TotalEnergies",
+          "story_url": "https://www.rigzone.com/news/totalenergies_bolsters_us_lng_foothold_with_new_nextdecade_deal-21-dec-2026-185362-article?rss=true",
+          "action": "Agreed with NextDecade on three additional trains at Rio Grande LNG in Brownsville, Texas"
+        },
+        {
+          "date": "2026-12-21",
+          "company": "NextDecade",
+          "story_url": "https://www.rigzone.com/news/totalenergies_bolsters_us_lng_foothold_with_new_nextdecade_deal-21-dec-2026-185362-article?rss=true",
+          "action": "Signed new agreement with TotalEnergies covering three additional Rio Grande LNG trains"
+        },
+        {
+          "date": "2026-12-21",
+          "company": "Baker Hughes",
+          "story_url": "https://lngprime.com/americas/baker-hughes-scores-rio-grande-lng-work/201956",
+          "action": "Secured long-term lifecycle services agreement for liquefaction equipment on Rio Grande LNG Trains 4 and 5"
+        },
+        {
+          "date": "2026-12-21",
+          "company": "NextDecade",
+          "story_url": "https://lngprime.com/americas/baker-hughes-scores-rio-grande-lng-work/201956",
+          "action": "Contracted Baker Hughes for lifecycle services on Rio Grande LNG Trains 4 and 5"
         }
       ]
     },
@@ -1554,6 +1578,18 @@
           "company": "Excelerate Energy",
           "story_url": "https://lngprime.com/contracts-and-tenders/wood-bags-iraq-lng-terminal-gig/201391",
           "action": "Hired Wood for project management on Iraq's first LNG import terminal"
+        },
+        {
+          "date": "2026-12-21",
+          "company": "Aktor",
+          "story_url": "https://lngprime.com/europe/aktor-seals-deal-to-buy-50-percent-stake-in-greek-fsru-project/201950",
+          "action": "Signed deal to buy 50 percent of Motor Oil's Dioriga Gas FSRU LNG import project"
+        },
+        {
+          "date": "2026-12-21",
+          "company": "Motor Oil",
+          "story_url": "https://lngprime.com/europe/aktor-seals-deal-to-buy-50-percent-stake-in-greek-fsru-project/201950",
+          "action": "Agreed to sell 50 percent of its planned Dioriga Gas FSRU project to Aktor"
         }
       ]
     },
