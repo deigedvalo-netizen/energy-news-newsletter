@@ -386,6 +386,18 @@
           "company": "TotalEnergies",
           "story_url": "https://lngprime.com/asia/vietnams-cai-mep-lng-terminal-gets-first-cargo-from-totalenergies/201688",
           "action": "Supplied the first LNG cargo to Vietnam's Cai Mep terminal."
+        },
+        {
+          "date": "2026-12-22",
+          "company": "QatarEnergy",
+          "story_url": "https://lngprime.com/asia/qatarenergy-pens-three-year-lng-supply-deal-with-kogas/201980",
+          "action": "Signed a three-year LNG supply agreement with South Korea's Kogas"
+        },
+        {
+          "date": "2026-12-22",
+          "company": "Kogas",
+          "story_url": "https://lngprime.com/asia/qatarenergy-pens-three-year-lng-supply-deal-with-kogas/201980",
+          "action": "Signed a three-year LNG supply agreement with QatarEnergy"
         }
       ]
     },
@@ -749,6 +761,30 @@
           "company": "NextDecade",
           "story_url": "https://lngprime.com/americas/baker-hughes-scores-rio-grande-lng-work/201956",
           "action": "Contracted Baker Hughes for lifecycle services on Rio Grande LNG Trains 4 and 5"
+        },
+        {
+          "date": "2026-12-21",
+          "company": "TotalEnergies",
+          "story_url": "https://www.rigzone.com/news/totalenergies_bolsters_us_lng_foothold_with_new_nextdecade_deal-21-dec-2026-185362-article?rss=true",
+          "action": "Agreed with NextDecade on three additional trains at Rio Grande LNG in Texas"
+        },
+        {
+          "date": "2026-12-21",
+          "company": "NextDecade",
+          "story_url": "https://www.rigzone.com/news/totalenergies_bolsters_us_lng_foothold_with_new_nextdecade_deal-21-dec-2026-185362-article?rss=true",
+          "action": "Agreed with TotalEnergies on three additional trains at Rio Grande LNG"
+        },
+        {
+          "date": "2026-12-21",
+          "company": "Baker Hughes",
+          "story_url": "https://lngprime.com/americas/baker-hughes-scores-rio-grande-lng-work/201956",
+          "action": "Secured long-term lifecycle services agreement for liquefaction equipment on Rio Grande LNG Trains 4 and 5"
+        },
+        {
+          "date": "2026-12-21",
+          "company": "NextDecade",
+          "story_url": "https://lngprime.com/americas/baker-hughes-scores-rio-grande-lng-work/201956",
+          "action": "Signed lifecycle services agreement with Baker Hughes covering Rio Grande LNG Trains 4 and 5"
         }
       ]
     },
@@ -868,6 +904,12 @@
           "company": "Maurel & Prom",
           "story_url": "https://lngprime.com/africa/maurel-prom-seals-gas-supply-deal-for-tanzanian-small-scale-lng-plant/201570",
           "action": "Signed additional gas supply agreement for Auyan Green Energy's mini LNG project in Mtwara, Tanzania."
+        },
+        {
+          "date": "2026-12-22",
+          "company": "UTM",
+          "story_url": "https://lngprime.com/africa/utm-takes-fid-on-nigerias-first-flng-project/202035",
+          "action": "Took final investment decision on Nigeria's first floating LNG project"
         }
       ]
     },
@@ -1238,6 +1280,12 @@
           "company": "Frontier Climate",
           "story_url": "https://www.globenewswire.com/fr/news-release/2026/12/17/3424090/0/en/arca-announces-landmark-carbon-removal-project-to-build-canada-s-next-clean-technology-industry.html",
           "action": "Backed Arca's Canadian carbon removal project in its largest single-company purchase to date."
+        },
+        {
+          "date": "2026-12-22",
+          "company": "SK Hynix",
+          "story_url": "https://carbonherald.com/sk-hynix-partners-with-south-korean-government-to-pre-purchase-carbon-removal-credits",
+          "action": "Partnered with South Korean government to pre-purchase carbon removal credits"
         }
       ]
     },
