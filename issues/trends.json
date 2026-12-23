@@ -398,6 +398,18 @@
           "company": "Kogas",
           "story_url": "https://lngprime.com/asia/qatarenergy-pens-three-year-lng-supply-deal-with-kogas/201980",
           "action": "Signed a three-year LNG supply agreement with QatarEnergy"
+        },
+        {
+          "date": "2026-12-23",
+          "company": "Venture Global",
+          "story_url": "https://lngprime.com/americas/venture-global-ptt-seal-20-year-lng-spa/202059",
+          "action": "Signed a 20-year LNG sales and purchase agreement with a unit of Thailand's PTT"
+        },
+        {
+          "date": "2026-12-21",
+          "company": "Osaka Gas",
+          "story_url": "https://lngprime.com/asia/kumul-seals-png-lng-supply-deal-with-osaka-gas-and-equinor/201859",
+          "action": "Agreed PNG LNG supply deal with Kumul"
         }
       ]
     },
@@ -1731,6 +1743,18 @@
           "company": "Valero",
           "story_url": "https://www.rigzone.com/news/valero_completes_houston_refinery_acquisition_targets_2027_restart-09-dec-2026-185275-article?rss=true",
           "action": "Completed purchase of a former Houston Ship Channel refining site from LyondellBasell, targeting a 2027 restart."
+        },
+        {
+          "date": "2026-12-22",
+          "company": "Delek US",
+          "story_url": "https://www.rigzone.com/news/delek_us_pbf_energy_refineries_bag_26mm_in_defense_production_funding-22-dec-2026-185378-article?rss=true",
+          "action": "Refineries received Defense Production Act funding to expand capacity"
+        },
+        {
+          "date": "2026-12-22",
+          "company": "PBF Energy",
+          "story_url": "https://www.rigzone.com/news/delek_us_pbf_energy_refineries_bag_26mm_in_defense_production_funding-22-dec-2026-185378-article?rss=true",
+          "action": "Refineries received Defense Production Act funding to expand capacity"
         }
       ]
     },
@@ -1843,6 +1867,12 @@
           "company": "Eni",
           "story_url": "https://www.ft.com/content/637689ab-bce8-4f9f-ad26-bc004561f77a?syn-25a6b1a6=1",
           "action": "Will build the world's largest floating LNG project, Argentina LNG"
+        },
+        {
+          "date": "2026-12-22",
+          "company": "Sinosure",
+          "story_url": "https://www.rigzone.com/news/wire/china_in_talks_to_help_secure_20b_argentina_lng_financing-22-dec-2026-185369-article?rss=true",
+          "action": "In talks with credit agencies to provide most of financing for Argentina LNG"
         }
       ]
     },
