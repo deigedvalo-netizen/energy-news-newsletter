@@ -457,6 +457,12 @@
           "company": "Duke Energy",
           "story_url": "https://www.utilitydive.com/news/historic-election-night-wont-change-growth-focus-at-duke-energy-executi/873965",
           "action": "Staying on data center-fueled growth plan, a $103 billion spending plan heavily focused on new natural gas generation"
+        },
+        {
+          "date": "2026-12-31",
+          "company": "OPC Energy",
+          "story_url": "https://www.prnewswire.com/news-releases/opc-energys-us-subsidiary-cpv-enters-into-a-long-term-capacity-agreement-with-a-global-hyperscaler--------------------------------for-the-2-1-gw-shay-project-302977054.html",
+          "action": "Its subsidiary CPV contracted all capacity of the 2.1 GW Shay gas plant to a hyperscaler for about 11 years"
         }
       ]
     },
