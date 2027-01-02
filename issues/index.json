@@ -529,6 +529,11 @@
       "date": "2027-01-01",
       "status": "SUBMITTED",
       "feed_sha256": "49f3c110e365720e5a5876cbbb9e8c8f55053d8b7a1a0d3526583ced32bcd7a5"
+    },
+    {
+      "date": "2027-01-02",
+      "status": "SUBMITTED",
+      "feed_sha256": "9f8bc6b495222bf9c116aa4fb3088a42a99d681561392ac36e1ed435a2905aec"
     }
   ]
 }
